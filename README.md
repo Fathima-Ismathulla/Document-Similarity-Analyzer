@@ -5,7 +5,7 @@ Requirements
 
 Create 10 short documents about:
 
-Python
+Python,
 AI,
 Machine Learning,
 Sports,
